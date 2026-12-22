@@ -1,0 +1,177 @@
+ ========================================================================================
+   PENGARUH CURAH HUJAN TERHADAP SALINITAS DAN PEMODELAN NERACA GARAM
+                   SERTA DETEKSI PENGENCERAN AIR LAUT
+ ========================================================================================
+ Total Data Harian           :    365 hari
+ Salinitas Klimatologi       :    32.72 PSU
+ Ambang Pengenceran (P10)    :    31.95 PSU
+ Curah Hujan Maksimum        :    86.30 mm/hari
+ Salinitas Minimum Observasi :    30.91 PSU
+ Salinitas Rata-rata         :    32.62 PSU
+ Validasi Model MLD (RMSE)   :    .6823 PSU
+ 
+ ----------------------------------------------------------------------------------------
+ [1. MATRIKS ANOMALI SALINITAS MINGGUAN (PSU)]
+ ----------------------------------------------------------------------------------------
+ Minggu   Hari-1   Hari-2   Hari-3   Hari-4   Hari-5   Hari-6   Hari-7
+ ----------------------------------------------------------------------------------------
+  M 1        .73      .76      .72      .70      .66      .68      .64
+  M 2        .59      .50      .56      .55      .57      .55      .51
+  M 3        .55      .55      .49      .49      .51      .45      .58
+  M 4        .64      .48      .41      .42      .48      .49      .46
+  M 5        .44      .53      .52      .54      .59      .70      .74
+  M 6        .84     1.03      .99     1.04      .89      .82      .81
+  M 7        .77      .76      .64      .58      .60      .69      .68
+  M 8        .64      .63      .62      .62      .56      .45     -.06
+  M 9       -.72     -.64     -.51     -.81    -1.00    -1.29    -1.62
+  M10      -1.81    -1.38    -1.44    -1.68    -1.80    -1.66     -.93
+  M11       -.71     -.75     -.93    -1.08     -.16      .43      .43
+  M12        .56      .66      .55      .64      .63      .68      .80
+  M13        .76      .84      .77      .56      .42      .33      .21
+  M14        .12      .23      .20      .24      .24      .45      .55
+  M15        .43     -.08     -.91    -1.17     -.73     -.37     -.88
+  M16      -1.06     -.93     -.91     -.89     -.87     -.76     -.75
+  M17       -.52      .53      .58      .46      .36      .51      .65
+  M18        .62      .30      .20      .05     -.12     -.14     -.18
+  M19       -.25     -.37     -.50     -.50     -.54     -.57     -.55
+  M20       -.52     -.47     -.47     -.44     -.42     -.41     -.37
+  M21       -.36     -.44     -.40     -.15     -.03      .25      .47
+  M22        .41      .44      .49      .34      .23      .18      .17
+  M23       -.05     -.05     -.24     -.21     -.32     -.35     -.38
+  M24       -.41     -.42     -.45     -.47     -.49     -.52     -.56
+  M25       -.65     -.86     -.79     -.75     -.69     -.62     -.58
+  M26       -.56     -.61     -.64     -.67     -.72     -.71     -.76
+  M27       -.73     -.74     -.72     -.76     -.73     -.69     -.72
+  M28       -.68     -.66     -.66     -.69     -.67     -.71     -.70
+  M29       -.67     -.66     -.69     -.67     -.67     -.67     -.70
+  M30       -.69     -.67     -.70     -.73     -.70     -.72     -.70
+  M31       -.72     -.78     -.80     -.79     -.78     -.78     -.78
+  M32       -.77     -.80     -.80     -.80     -.76     -.88     -.95
+  M33       -.83     -.67     -.53     -.33     -.18     -.21     -.69
+  M34       -.70     -.55     -.60     -.59     -.53     -.43     -.14
+  M35       -.01      .02     -.30     -.48     -.75     -.81     -.87
+  M36       -.84     -.85     -.84     -.81     -.75     -.82     -.84
+  M37       -.83     -.98     -.83     -.72     -.59     -.36     -.07
+  M38        .21      .09     -.34     -.61     -.64     -.79     -.89
+  M39       -.90     -.85     -.84     -.83     -.82     -.86     -.88
+  M40       -.89     -.84     -.82     -.81     -.82     -.79     -.81
+  M41       -.67     -.70     -.69     -.64     -.67     -.67     -.65
+  M42       -.65     -.63     -.60     -.61     -.61     -.61     -.63
+  M43       -.59     -.60     -.59     -.01      .13      .22      .34
+  M44        .63      .63      .68      .73      .74      .72      .67
+  M45        .63      .69      .71      .63      .78      .76      .69
+  M46        .74      .71      .68      .67      .73      .77      .69
+  M47        .65      .70      .75      .74      .72      .71      .61
+  M48        .58      .62      .65      .67      .70      .72      .73
+  M49        .69      .57      .59      .58      .51      .47      .50
+  M50        .51      .49      .47      .46      .43      .46      .57
+  M51        .67      .67      .70      .72      .78      .70      .67
+  M52        .69      .66      .64      .71      .76      .70      .65
+  M53        .63  -999.00  -999.00  -999.00  -999.00  -999.00  -999.00
+ 
+ ----------------------------------------------------------------------------------------
+ [2. ANALISIS TIME-LAG (CROSS-CORRELATION HUJAN VS SALINITAS)]
+ ----------------------------------------------------------------------------------------
+ Lag  0 hari  -> Korelasi (r) =    .1890
+ Lag  1 hari  -> Korelasi (r) =    .1997
+ Lag  2 hari  -> Korelasi (r) =    .2037
+ Lag  3 hari  -> Korelasi (r) =    .2054
+ Lag  4 hari  -> Korelasi (r) =    .2142
+ Lag  5 hari  -> Korelasi (r) =    .2145
+ >> Respon Dominan pada Lag- 0 hari (r =    .1890)
+ ----------------------------------------------------------------------------------------
+ [3. RINCIAN PERISTIWA PENGENCERAN EKSTREM (SALINITAS < 31.95 PSU, >= 3 HARI)]
+ ----------------------------------------------------------------------------------------
+ === EVENT PENGENCERAN KE- 1 ===
+    Periode                 : 2025-03-01 s.d. 2025-03-11
+    Durasi (D)              :   11 Hari
+    Tanggal Puncak          : 2025-03-05
+    Salinitas Minimum       :    30.91 PSU
+    Intensitas Maksimum     :     1.81 PSU
+    Intensitas Rata-rata    :     1.40 PSU
+    Intensitas Kumulatif    :    15.42 PSU*hari
+    Rate of Freshening      :    .2600 PSU/hari (Win: 4 hari)
+    Rate of Recovery        :    .1734 PSU/hari (Win: 6 hari)
+    Kategori                : CATEGORY II - STRONG ( 2.35x)
+ 
+ === EVENT PENGENCERAN KE- 2 ===
+    Periode                 : 2025-04-15 s.d. 2025-04-20
+    Durasi (D)              :    6 Hari
+    Tanggal Puncak          : 2025-04-16
+    Salinitas Minimum       :    31.66 PSU
+    Intensitas Maksimum     :     1.06 PSU
+    Intensitas Rata-rata    :      .92 PSU
+    Intensitas Kumulatif    :     5.53 PSU*hari
+    Rate of Freshening      :    .2851 PSU/hari (Win: 1 hari)
+    Rate of Recovery        :    .0713 PSU/hari (Win: 4 hari)
+    Kategori                : CATEGORY I - MODERATE ( 1.37x)
+ 
+ === EVENT PENGENCERAN KE- 3 ===
+    Periode                 : 2025-07-31 s.d. 2025-08-09
+    Durasi (D)              :   10 Hari
+    Tanggal Puncak          : 2025-08-01
+    Salinitas Minimum       :    31.92 PSU
+    Intensitas Maksimum     :      .80 PSU
+    Intensitas Rata-rata    :      .79 PSU
+    Intensitas Kumulatif    :     7.90 PSU*hari
+    Rate of Freshening      :    .0337 PSU/hari (Win: 1 hari)
+    Rate of Recovery        :    .0042 PSU/hari (Win: 8 hari)
+    Kategori                : CATEGORY I - MODERATE ( 1.04x)
+ 
+ === EVENT PENGENCERAN KE- 4 ===
+    Periode                 : 2025-08-11 s.d. 2025-08-13
+    Durasi (D)              :    3 Hari
+    Tanggal Puncak          : 2025-08-12
+    Salinitas Minimum       :    31.77 PSU
+    Intensitas Maksimum     :      .95 PSU
+    Intensitas Rata-rata    :      .89 PSU
+    Intensitas Kumulatif    :     2.67 PSU*hari
+    Rate of Freshening      :    .1794 PSU/hari (Win: 1 hari)
+    Rate of Recovery        :    .1794 PSU/hari (Win: 1 hari)
+    Kategori                : CATEGORY I - MODERATE ( 1.23x)
+ 
+ === EVENT PENGENCERAN KE- 5 ===
+    Periode                 : 2025-09-01 s.d. 2025-09-06
+    Durasi (D)              :    6 Hari
+    Tanggal Puncak          : 2025-09-02
+    Salinitas Minimum       :    31.85 PSU
+    Intensitas Maksimum     :      .87 PSU
+    Intensitas Rata-rata    :      .83 PSU
+    Intensitas Kumulatif    :     5.00 PSU*hari
+    Rate of Freshening      :    .0958 PSU/hari (Win: 1 hari)
+    Rate of Recovery        :    .0239 PSU/hari (Win: 4 hari)
+    Kategori                : CATEGORY I - MODERATE ( 1.12x)
+ 
+ === EVENT PENGENCERAN KE- 6 ===
+    Periode                 : 2025-09-08 s.d. 2025-09-12
+    Durasi (D)              :    5 Hari
+    Tanggal Puncak          : 2025-09-11
+    Salinitas Minimum       :    31.74 PSU
+    Intensitas Maksimum     :      .98 PSU
+    Intensitas Rata-rata    :      .86 PSU
+    Intensitas Kumulatif    :     4.30 PSU*hari
+    Rate of Freshening      :    .0700 PSU/hari (Win: 3 hari)
+    Rate of Recovery        :    .2099 PSU/hari (Win: 1 hari)
+    Kategori                : CATEGORY I - MODERATE ( 1.27x)
+ 
+ === EVENT PENGENCERAN KE- 7 ===
+    Periode                 : 2025-09-22 s.d. 2025-10-07
+    Durasi (D)              :   16 Hari
+    Tanggal Puncak          : 2025-09-24
+    Salinitas Minimum       :    31.82 PSU
+    Intensitas Maksimum     :      .90 PSU
+    Intensitas Rata-rata    :      .84 PSU
+    Intensitas Kumulatif    :    13.45 PSU*hari
+    Rate of Freshening      :    .0648 PSU/hari (Win: 2 hari)
+    Rate of Recovery        :    .0100 PSU/hari (Win:13 hari)
+    Kategori                : CATEGORY I - MODERATE ( 1.17x)
+ 
+ ----------------------------------------------------------------------------------------
+ [4. KESIMPULAN OTOMATIS HASIL PEMODELAN & ANALISIS]
+ ----------------------------------------------------------------------------------------
+ 1. Total Kejadian Pengenceran :    7 Event Terdeteksi.
+ 2. Kejadian Terlama           : Event ke- 7 (2025-09-22 s.d. 2025-10-07) selama  16 hari.
+ 3. Pengaruh Curah Hujan       : Korelasi negatif terkuat pada Lag- 0 hari (r =    .1890).
+    Interpretasi Fisis         : Variabilitas salinitas lebih dominan dipengaruhi adveksi arus.
+ 4. Performa Model Neraca Garam: Cukup (RMSE =    .6823 PSU, dipengaruhi adveksi 3D).
+ ========================================================================================
